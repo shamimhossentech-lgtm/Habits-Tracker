@@ -1,0 +1,6 @@
+{
+  "name": "AI Daily Planner",
+  "description": "An AI-powered daily planner, routine manager, priority task scheduler, habit builder, and deep focus timer to optimize productivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
